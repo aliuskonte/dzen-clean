@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "Dzen Clean (RSYA & Anti-Adblock)",
+  "version": "1.0.0",
+  "description": "Блокировка рекламы РСЯ, MyTarget и антиадблока Дзен Про на dzen.ru без Service Worker",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "*://dzen.ru/*",
+    "*://*.dzen.ru/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "dzen_ads",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://dzen.ru/*",
+        "*://*.dzen.ru/*"
+      ],
+      "css": [
+        "dzen.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    {
+      "matches": [
+        "*://dzen.ru/*",
+        "*://*.dzen.ru/*"
+      ],
+      "js": [
+        "dzen-main.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  {"id": 1, "priority": 1, "action": {"type": "block"}, "condition": {"urlFilter": "||an.yandex.ru^", "initiatorDomains": ["dzen.ru", "m.dzen.ru"], "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "image", "ping", "other"]}},
+  {"id": 2, "priority": 1, "action": {"type": "block"}, "condition": {"urlFilter": "||yandex.ru/ads/", "initiatorDomains": ["dzen.ru", "m.dzen.ru"], "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "image", "ping", "other"]}},
+  {"id": 3, "priority": 1, "action": {"type": "block"}, "condition": {"urlFilter": "||ad.mail.ru^", "initiatorDomains": ["dzen.ru", "m.dzen.ru"], "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "image", "ping", "other"]}},
+  {"id": 4, "priority": 1, "action": {"type": "block"}, "condition": {"urlFilter": "||r.mradx.net^", "initiatorDomains": ["dzen.ru", "m.dzen.ru"], "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "image", "ping", "other"]}},
+  {"id": 5, "priority": 1, "action": {"type": "block"}, "condition": {"urlFilter": "||target.my.com^", "initiatorDomains": ["dzen.ru", "m.dzen.ru"], "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "image", "ping", "other"]}},
+  {"id": 6, "priority": 1, "action": {"type": "block"}, "condition": {"urlFilter": "||adfox.ru^", "initiatorDomains": ["dzen.ru", "m.dzen.ru"], "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "image", "ping", "other"]}},
+  {"id": 7, "priority": 1, "action": {"type": "block"}, "condition": {"urlFilter": "||banners.adfox.ru^", "initiatorDomains": ["dzen.ru", "m.dzen.ru"], "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "image", "ping", "other"]}},
+  {"id": 8, "priority": 1, "action": {"type": "block"}, "condition": {"urlFilter": "||yastatic.net/pcode/", "initiatorDomains": ["dzen.ru", "m.dzen.ru"], "resourceTypes": ["script", "xmlhttprequest", "sub_frame", "other"]}},
+  {"id": 9, "priority": 1, "action": {"type": "block"}, "condition": {"urlFilter": "||avatars.mds.yandex.net/get-direct/", "initiatorDomains": ["dzen.ru", "m.dzen.ru"], "resourceTypes": ["image", "xmlhttprequest", "other"]}},
+  {"id": 10, "priority": 1, "action": {"type": "block"}, "condition": {"urlFilter": "||static-mon.yandex.net^", "initiatorDomains": ["dzen.ru", "m.dzen.ru"], "resourceTypes": ["script", "xmlhttprequest", "ping", "other"]}}
+]

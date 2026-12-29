@@ -1,0 +1,81 @@
+/* Главная лента и правая колонка dzen.ru */
+.news-mt-advert,
+.news-mt-advert__placeholder,
+.mg-advert,
+.mg-advert > div[class*="loader"],
+div[class*="MyTargetAdvert"],
+div[class^="BrandingAdvert"],
+#top-banner,
+#ad-banner,
+div[class*="adv-skeleton___"],
+div[class^="dzen-desktop--feed-one-column-right-skeleton__"],
+div[class^="dzen-desktop--horizontal-article-skeleton__"],
+div[class*="feed-one-column-right-panel__ad-"],
+div[class^="dzen-desktop--auto-slide-ad__"],
+div[class*=" dzen-desktop--auto-slide-ad__"],
+div[data-testid="main-one-column-right-ad"],
+div:has(> div[data-testid="main-one-column-right-ad"]),
+article#card-rtb,
+article[data-testid="card-rtb"],
+article[aria-label="Карточка рекламы"],
+article[class*="--card-rtb__"],
+article[class*="NeedStub-"],
+article:has(> div[data-allowed-click]),
+article:has(div[class*="horizontal-article-skeleton__"]),
+div[class*="feed-one-column-item__"]:has(> article > div[data-allowed-click]),
+div[class*="feed-one-column-item__"]:has(> article[class*="NeedStub-"]),
+div[class*="feed-one-column-item__"]:has(> article div[class*="horizontal-article-skeleton__"]),
+#ArticleFeedMicroApp div[class*="--base__"] > div:has(> article > div[data-allowed-click]),
+.card-rtb-one-column-stub,
+div[data-testid="promo-article-card-wrapper"],
+article:has(> div[data-ad-type]),
+article:has(div[data-testid="card-rtb-ad"]),
+
+/* Новости Дзена (dzen.ru/news/rubric/* и dzen.ru/news/story/*) */
+div[class*="InfiniteStoryAdColumnItem"],
+div[class*="news-site--"][class*="AdColumn"],
+div[class*="news-site--"][class*="advertSlot"],
+div[class*="-desktop-"][class*="-placeholder__"],
+div[class*="-redesign-placeholder__"],
+div:has(> div[class*="-redesign-placeholder__"]),
+div:has(> div > div[class*="-redesign-placeholder__"]),
+.news-page-layout__content > div.news-page-layout__rubricator + div[id][class]:has(div[class*="placeholder__"]),
+div[data-testid="story-advert-slot"],
+div[data-testid="preloaded-swap"],
+div[id^="lXqs-"],
+div[id*="_R-V-"],
+div[id*="_R-E-"],
+div[id^="-R-A-"],
+div[id*="-R-A-"],
+
+/* Антиадблок «Рекламу можно отключить с подпиской Дзен Про» */
+div[class^="content--dzen-pro-"],
+div[class*=" content--dzen-pro-"],
+div[class^="content--dzen-pro-article-banner"],
+div[class*="dzen-pro-banner"],
+div[data-testid*="dzen-pro"],
+
+/* Страницы статей dzen.ru/a/... и SPA-оверлей статей */
+div[class^="content--unified-article-and-news-"],
+div[class*="-single-desktop-pla"],
+div[class^="content--article-item__rightAdWrapper"],
+div[class*="rightAdWrapper"],
+div[class*="articleLayout-"] > div[class*="Column-3P"] > div[class]:has(div:is([id*="-R-A-"], [id*="-articleRight-"], [id^="ad-"])),
+div[class^="article-feed--redesign-feed"] div[class*="article-feed--base"] > div[id][class]:not(:has(> div[class^="article-feed-"][class*="_cardWrapper-"])),
+div[style^="--maxRightAdHeight:"],
+div[class*="ad-block__placeholder"],
+div[class*="bottomAdUnderComments-"],
+div[class*="__forceShowPlaceholder-"],
+div[class^="article-botom-single-desktop-placehoder__"],
+div[id^="ad-"][class*="__isStretched"],
+div[data-testid="mascot-banner"],
+div[class^="content--mascot-banner-"],
+div[class*=" content--mascot-banner-"] {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
