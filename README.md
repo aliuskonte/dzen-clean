@@ -41,8 +41,8 @@
 ### 1. Скачайте репозиторий
 
 ```bash
-git clone <URL-репозитория>
-cd <папка-репозитория>
+git clone https://github.com/aliuskonte/dzen-clean.git
+cd dzen-clean
 ```
 
 Либо скачайте ZIP-архив репозитория через кнопку **Code → Download ZIP** и распакуйте его.
